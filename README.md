@@ -1,5 +1,7 @@
 # Libre DWG reader
 
+<img width="1892" height="888" alt="Screenshot 2026-04-03 at 15 33 47" src="https://github.com/user-attachments/assets/1df9401e-dfe6-40fe-9ee0-0e8a85570611" />
+
 Browser-only DWG prereader built with React, Vite and TypeScript. The app loads a local `.dwg`, reads it via `@mlightcad/libredwg-web`, normalizes the result into a separate scene model, renders it as SVG, and shows diagnostics for unsupported entities.
 
 ## Current scope
